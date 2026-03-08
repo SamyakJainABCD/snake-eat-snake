@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=4 uid="uid://hagww4laexbo"]
+
+[ext_resource type="Script" uid="uid://b3hjkobeseg8t" path="res://scripts/lvl_1.gd" id="1_0jtq1"]
+[ext_resource type="TileSet" uid="uid://c218qqfc3t5g3" path="res://assets/tile_set.tres" id="1_olpnp"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_0jtq1")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.2
+autostart = true
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+position = Vector2(0, 1)
+tile_map_data = PackedByteArray("AAAFAAgAAQAAAAEAAAAGAAgAAQAAAAEAAAAHAAgAAQAAAAEAAAAIAAgAAQAAAAEAAAAOABcAAQAAAAEAAAAPABcAAQAAAAEAAAAQABcAAQAAAAEAAAARABcAAQAAAAEAAAASABcAAQAAAAEAAAAhAAwAAQAAAAEAAAAiAAwAAQAAAAEAAAAjAAwAAQAAAAEAAAAkAAwAAQAAAAEAAAAlAAwAAQAAAAEAAAAmAAwAAQAAAAEAAAAnAA0AAQAAAAEAAAAoAA0AAQAAAAEAAAAhAB0AAQAAAAEAAAAhAB4AAQAAAAEAAAAhAB8AAQAAAAEAAAAhACAAAQAAAAEAAAAzAB4AAQAAAAEAAAA0AB4AAQAAAAEAAAA1AB4AAQAAAAEAAAA2AB4AAQAAAAEAAAA=")
+tile_set = ExtResource("1_olpnp")
+y_sort_origin = -1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_right = 40.0
+offset_bottom = 23.0

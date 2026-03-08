@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://c3i4tdrj5x3lj"]
+
+[ext_resource type="Script" uid="uid://cxbmgli3u2rko" path="res://scripts/snake.gd" id="1_a5f6l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fdrta"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_674bt"]
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_a5f6l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_fdrta")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+mesh = SubResource("PlaneMesh_674bt")
